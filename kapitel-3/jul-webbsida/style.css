@@ -25,6 +25,7 @@ background-color: #800e13;
 width: 700px;
 margin: auto;
 padding: 30px;
+display: grid;
 }
 
 header{
@@ -48,10 +49,12 @@ a.aktiv{
 }}
 }
 main{
+    
     h2{
         text-align: center;
         margin-top: 25px;
         color: cornsilk;
+    
     }
     figure{
         width: 400px;
@@ -60,18 +63,22 @@ main{
         margin:auto;
         text-align: center;
         img{
-
+            size: 300px;
         }
-        figcaption{ 
+        figcaption{
 
         }
         p{
 
         }
     }
+   display: grid;
+   gap: 30px;
 }
+
 footer{
     p{
+        size: 300px;
 margin-top: 15px;
     }
 }

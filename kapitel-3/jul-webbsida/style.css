@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap');
+</style>
+/* Enkel CSS-reset */
+html {
+    box-sizing: border-box;
+}
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+body, h1, h2, h3, h4, h5, h6, p, ul {
+    margin: 0;
+    padding: 0;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* kontainer */
+body{
+    background-image: url(./bilder/fireplace.jpeg);
+}
+.kontainer{
+background-color: #800e13;
+width: 700px;
+margin: auto;
+padding: 30px;
+}
+
+header{
+h1{
+     font-family: "Edu VIC WA NT Hand", cursive;
+     font-size: 65px;
+     text-align: center;
+}
+nav{
+    text-align: center;
+    margin-top: 10px;
+a{
+    background-color:azure ;
+    padding: 2px;
+    }
+a:hover{
+    background-color:blue;
+}
+a.aktiv{
+    background-color: blue;
+}}
+}
+main{
+    h2{
+        text-align: center;
+        margin-top: 25px;
+        color: cornsilk;
+    }
+    figure{
+        width: 400px;
+        padding:none;
+        background-color:#800e13;
+        margin:auto;
+        text-align: center;
+        img{
+
+        }
+        figcaption{ 
+
+        }
+        p{
+
+        }
+    }
+}
+footer{
+    p{
+margin-top: 15px;
+    }
+}
